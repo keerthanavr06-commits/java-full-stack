@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Keethu - Portfolio | B.Tech CSE Student</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            
+            body {
+                font-family: 'Arial', sans-serif;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: #333;
+                line-height: 1.6;
+            }
+            
+            .container {
+                max-width: 900px;
+                margin: 0 auto;
+                padding: 20px;
+            }
+            
+            header {
+                background-color: #fff;
+                padding: 40px;
+                border-radius: 10px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                margin-bottom: 30px;
+                text-align: center;
+            }
+            
+            h1 {
+                color: #667eea;
+                font-size: 2.5em;
+                margin-bottom: 10px;
+            }
+            
+            .subtitle {
+                color: #666;
+                font-size: 1.2em;
+                margin-bottom: 15px;
+            }
+            
+            .tagline {
+                color: #764ba2;
+                font-style: italic;
+                font-size: 1em;
+            }
+            
+            section {
+                background-color: #fff;
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                margin-bottom: 20px;
+            }
+            
+            h2 {
+                color: #667eea;
+                border-bottom: 3px solid #764ba2;
+                padding-bottom: 10px;
+                margin-bottom: 20px;
+                font-size: 1.8em;
+            }
+            
+            h3 {
+                color: #764ba2;
+                margin-top: 15px;
+                margin-bottom: 10px;
+            }
+            
+            p {
+                color: #555;
+                margin-bottom: 15px;
+                font-size: 1em;
+            }
+            
+            .skills-list {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin: 15px 0;
+            }
+            
+            .skill-tag {
+                background-color: #667eea;
+                color: white;
+                padding: 8px 15px;
+                border-radius: 20px;
+                font-size: 0.9em;
+            }
+            
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin: 20px 0;
+            }
+            
+            table th {
+                background-color: #667eea;
+                color: white;
+                padding: 12px;
+                text-align: left;
+                font-weight: bold;
+            }
+            
+            table td {
+                padding: 10px 12px;
+                border-bottom: 1px solid #ddd;
+            }
+            
+            table tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            
+            table tr:hover {
+                background-color: #f0f0f0;
+            }
+            
+            ol {
+                margin-left: 20px;
+                margin-top: 10px;
+            }
+            
+            ol li {
+                margin-bottom: 8px;
+            }
+            
+            .highlight {
+                color: #764ba2;
+                font-weight: bold;
+            }
+            
+            .cta-button {
+                display: inline-block;
+                background-color: #667eea;
+                color: white;
+                padding: 12px 30px;
+                border-radius: 5px;
+                text-decoration: none;
+                margin-top: 15px;
+                transition: background-color 0.3s ease;
+            }
+            
+            .cta-button:hover {
+                background-color: #764ba2;
+            }
+            
+            footer {
+                background-color: #fff;
+                padding: 20px;
+                border-radius: 10px;
+                text-align: center;
+                color: #666;
+                margin-top: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>Keethu</h1>
+                <p class="subtitle">B.Tech in Computer Science & Engineering</p>
+                <p class="tagline">Passionate about technology, coding, and innovation</p>
+            </header>
+
+            <section>
+                <h2>About Me</h2>
+                <p>I am a dedicated and enthusiastic <span class="highlight">B.Tech CSE student</span> with a strong foundation in computer science fundamentals. I have a passion for problem-solving and developing innovative solutions using various programming languages and technologies.</p>
+                <p>I am currently in my 3rd year of engineering studies and actively working on improving my technical skills through hands-on projects and continuous learning.</p>
+            </section>
+
+            <section>
+                <h2>Technical Skills</h2>
+                <h3>Programming Languages:</h3>
+                <div class="skills-list">
+                    <span class="skill-tag">C</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">HTML</span>
+                </div>
+                <h3>Areas of Interest:</h3>
+                <ul style="margin-left: 20px;">
+                    <li>Data Structures & Algorithms</li>
+                    <li>Database Management Systems</li>
+                    <li>Operating Systems</li>
+                    <li>Computer Networks</li>
+                    <li>Web Development</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Academic Performance</h2>
+                <p>5<sup>th</sup> Semester Results:</p>
+                <table>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                        <th>Grade</th>
+                    </tr>
+                    <tr>
+                        <td>DBMS (Database Management Systems)</td>
+                        <td>80</td>
+                        <td><span class="highlight">A</span></td>
+                    </tr>
+                    <tr>
+                        <td>OS (Operating Systems)</td>
+                        <td>90</td>
+                        <td><span class="highlight">A+</span></td>
+                    </tr>
+                    <tr>
+                        <td>DSA (Data Structures & Algorithms)</td>
+                        <td>85</td>
+                        <td><span class="highlight">A</span></td>
+                    </tr>
+                    <tr>
+                        <td>CN (Computer Networks)</td>
+                        <td>75</td>
+                        <td><span class="highlight">B</span></td>
+                    </tr>
+                    <tr>
+                        <td>DAA (Design & Analysis of Algorithms)</td>
+                        <td>80</td>
+                        <td><span class="highlight">A</span></td>
+                    </tr>
+                </table>
+            </section>
+
+            <section>
+                <h2>What's Next?</h2>
+                <p>I am actively seeking opportunities to apply my knowledge in real-world projects and expand my expertise in full-stack development and emerging technologies.</p>
+                <a href="form.html" class="cta-button">Get in Touch</a>
+            </section>
+
+            <footer>
+                <p>&copy; 2024 Keethu | B.Tech CSE Student | Portfolio</p>
+            </footer>
+        </div>
+    </body>
+</html>
