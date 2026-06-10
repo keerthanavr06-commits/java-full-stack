@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keethana | Software Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #111b32;
+      --surface-soft: #16203f;
+      --text: #edf2fb;
+      --muted: #98a8c2;
+      --accent: #5f9df7;
+      --accent-soft: #3f7ce0;
+      --shadow: rgba(0, 0, 0, 0.35);
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, rgba(95, 157, 247, 0.15), transparent 25%),
+        linear-gradient(180deg, #0d162a 0%, #08101f 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at 20% 10%, rgba(95, 157, 247, 0.15), transparent 18%),
+        radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.08), transparent 15%);
+      pointer-events: none;
+    }
+
+    .container {
+      width: min(1180px, calc(100% - 2rem));
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      padding: 1.5rem 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    nav {
+      display: flex;
+      gap: 1.4rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+      min-height: 75vh;
+      padding-bottom: 3rem;
+    }
+
+    .hero-content {
+      max-width: 680px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 4vw, 4.2rem);
+      margin-bottom: 1rem;
+      letter-spacing: -0.05em;
+    }
+
+    .hero h2 {
+      color: var(--accent);
+      font-size: 1.1rem;
+      margin-bottom: 1.3rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.95rem 1.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-soft));
+      color: #fff;
+      box-shadow: 0 18px 45px rgba(95, 157, 247, 0.2);
+    }
+
+    .btn-secondary {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.04);
+      border-color: rgba(150, 170, 240, 0.22);
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .hero-card {
+      position: relative;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 32px;
+      padding: 2rem;
+      box-shadow: 0 26px 80px rgba(0, 0, 0, 0.18);
+      backdrop-filter: blur(18px);
+    }
+
+    .hero-card h3 {
+      margin-bottom: 1rem;
+      color: var(--text);
+      font-size: 1.2rem;
+    }
+
+    .info-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .info-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 1rem 1.15rem;
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .info-item span {
+      color: var(--muted);
+    }
+
+    .info-value {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    section {
+      padding: 3rem 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .section-title span {
+      display: inline-flex;
+      width: 2.5rem;
+      height: 2.5rem;
+      align-items: center;
+      justify-content: center;
+      background: rgba(95, 157, 247, 0.15);
+      border-radius: 12px;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .section-title h2 {
+      font-size: 1.35rem;
+      letter-spacing: -0.03em;
+    }
+
+    .about-grid,
+    .skills-grid,
+    .projects-grid,
+    .experience-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 24px;
+      padding: 1.75rem;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.14);
+    }
+
+    .about-grid {
+      grid-template-columns: 1.2fr 0.8fr;
+    }
+
+    .about-text p {
+      margin-bottom: 1rem;
+      color: var(--muted);
+    }
+
+    .about-highlights {
+      display: grid;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .highlight {
+      display: flex;
+      gap: 0.9rem;
+      align-items: flex-start;
+    }
+
+    .highlight strong {
+      color: var(--accent);
+      min-width: 3rem;
+    }
+
+    .skills-grid {
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    }
+
+    .skill-badge {
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .experience-grid,
+    .projects-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .experience-card,
+    .project-card {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .card-header h3 {
+      font-size: 1.1rem;
+    }
+
+    .card-header span {
+      color: var(--muted);
+    }
+
+    .project-tags {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin-top: 0.5rem;
+    }
+
+    .tag {
+      font-size: 0.85rem;
+      color: var(--accent);
+      background: rgba(95, 157, 247, 0.12);
+      padding: 0.5rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .contact-grid {
+      grid-template-columns: 1.1fr 0.9fr;
+    }
+
+    .contact-summary {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 24px;
+      padding: 2rem;
+    }
+
+    .contact-summary h3 {
+      margin-bottom: 1rem;
+    }
+
+    .form-group {
+      display: grid;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    label {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+      border-radius: 16px;
+      padding: 0.95rem 1rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: rgba(95, 157, 247, 0.45);
+      box-shadow: 0 0 0 4px rgba(95, 157, 247, 0.12);
+    }
+
+    textarea {
+      min-height: 170px;
+      resize: vertical;
+    }
+
+    .footer {
+      padding: 2rem 0 3rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: rgba(95, 157, 247, 0.08);
+      border-radius: 999px;
+      padding: 0.5rem 0.85rem;
+      border: 1px solid rgba(95, 157, 247, 0.16);
+    }
+
+    @media (max-width: 850px) {
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#home">
+        <span>KT</span>
+        Keethana Portfolio
+      </a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h2>Hello, I'm</h2>
+        <h1>Keethana</h1>
+        <h2 class="hero-title">B.Tech CSE | Software Developer</h2>
+        <p>
+          I design and build modern software experiences with a focus on full-stack web applications,
+          user-centered interfaces, and maintainable code. Passionate about clean architecture,
+          automation, and delivering solutions that help teams move faster.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="#contact">Hire Me</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h3>Quick Profile</h3>
+        <div class="info-grid">
+          <div class="info-item">
+            <span>Degree</span>
+            <span class="info-value">B.Tech CSE</span>
+          </div>
+          <div class="info-item">
+            <span>College</span>
+            <span class="info-value">Mother Theresa Engineering College</span>
+          </div>
+          <div class="info-item">
+            <span>Experience</span>
+            <span class="info-value">Internship & Project Work</span>
+          </div>
+          <div class="info-item">
+            <span>Focus</span>
+            <span class="info-value">Web, Cloud & Automation</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about">
+      <div class="section-title">
+        <span>01</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text card">
+          <p>
+            I am a dedicated software engineer from Mother Theresa Engineering College specializing in
+            computer science. I enjoy transforming ideas into polished digital products, collaborating with
+            teams, and writing code that is simple, scalable, and reliable.
+          </p>
+          <p>
+            My background includes front-end development, responsive UI design, API integration, and working
+            with development tools that accelerate delivery. I bring a disciplined approach to problem solving
+            and a creative mindset for improving user journeys.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight"><strong>1.</strong><span>Strong foundation in algorithms, data structures and software design.</span></div>
+            <div class="highlight"><strong>2.</strong><span>Experience building production-ready web interfaces and data-driven dashboards.</span></div>
+            <div class="highlight"><strong>3.</strong><span>Comfortable using version control, code reviews, and agile collaboration.</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Professional Highlights</h3>
+          <div class="highlight"><strong>Software</strong><span>Full-stack web applications, front-end design, REST APIs, automation scripts.</span></div>
+          <div class="highlight"><strong>Tools</strong><span>VS Code, Git, GitHub, Figma, npm, Chrome DevTools, Postman.</span></div>
+          <div class="highlight"><strong>Approach</strong><span>Clean code, accessibility, testing, continuous learning.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-title">
+        <span>02</span>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-badge">HTML & CSS</div>
+        <div class="skill-badge">JavaScript</div>
+        <div class="skill-badge">Responsive Design</div>
+        <div class="skill-badge">React / Web Components</div>
+        <div class="skill-badge">Node.js & Express</div>
+        <div class="skill-badge">APIs & JSON</div>
+        <div class="skill-badge">Git & GitHub</div>
+        <div class="skill-badge">UI/UX Fundamentals</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-title">
+        <span>03</span>
+        <h2>Selected Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card card">
+          <div class="card-header">
+            <h3>Smart Portfolio Website</h3>
+            <span>Web Development</span>
+          </div>
+          <p>
+            A responsive portfolio website built to showcase professional work, with animated sections,
+            interactive navigation, and mobile-first layout for modern devices.
+          </p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card card">
+          <div class="card-header">
+            <h3>Task Manager App</h3>
+            <span>Full Stack</span>
+          </div>
+          <p>
+            A task tracking application with client-side form handling, local storage persistence, and
+            a clean interface for managing priorities and deadlines.
+          </p>
+          <div class="project-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">Local Storage</span>
+            <span class="tag">UX</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-title">
+        <span>04</span>
+        <h2>Contact</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-summary card">
+          <h3>Let's build something great</h3>
+          <p>
+            I am available for internships and junior software engineering roles. If you have a project,
+            collaboration idea, or want to connect, send a message and I will respond promptly.
+          </p>
+          <div class="highlight"><strong>Email:</strong><span>keethana@example.com</span></div>
+          <div class="highlight"><strong>College:</strong><span>Mother Theresa Engineering College</span></div>
+          <div class="highlight"><strong>Field:</strong><span>Computer Science & Engineering</span></div>
+        </div>
+
+        <form class="card" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your opportunity" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Designed and developed by Keethana — B.Tech CSE, Mother Theresa Engineering College</p>
+    </footer>
+  </div>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !email || !message) {
+        alert('Please fill in all fields to send a message.');
+        return;
+      }
+
+      alert(`Thank you, ${name}! Your message has been received. I will get back to you soon.`);
+      form.reset();
+    });
+  </script>
+</body>
+</html>
