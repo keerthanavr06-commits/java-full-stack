@@ -1,0 +1,21 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: purple;
+    color: white;
+    font-size: 0.5cm;
+    padding: 1cm;
+    border-radius: 1cm;
+    font-style: italic;
+
+}
+ul{
+    display: flex;
+    gap:1cm;
+    list-style:circle;
+
+    }
+    nav{
+        flex-direction:column;
+    }

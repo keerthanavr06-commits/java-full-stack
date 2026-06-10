@@ -1,0 +1,92 @@
+.item{
+    display: grid;
+    grid-template-rows: repeat(1,1fr);
+    
+    gap: 10px;
+}
+.d1{
+    background: purple;
+    text-align: center;
+    padding: 20px;
+    font-size: italic;
+    border-radius: 2cm;
+     background: linear-gradient(45deg, red, orange,blue,skyblue);
+     gap: 0px;
+}
+    
+.d2{
+    background: pink;
+    text-align: center;
+    padding: 20px;
+    font-size: italic;
+    border-radius: 2cm;
+    gap:1cm;
+     margin:0cm 2cm 0cm 2cm;
+}
+
+.d3{
+    background: cyan;
+    text-align: center;
+    padding: 20px;
+    font-size: italic;
+    border-radius: 2cm;
+    gap:2cm;
+     margin:0cm 4cm 0cm 4cm;
+
+}
+.d4{
+    background: yellow;
+    text-align: center;
+    padding: 20px;
+    font-size: italic;
+    border-radius: 2cm;
+        gap: 3cm;
+        margin:0cm 6cm 0cm 6cm;
+}
+.d5{
+    background: green;
+    text-align: center;
+    padding: 50px;
+    margin: 10px;
+    font-size: italic;
+    border-radius: 2cm;
+    gap: 4cm;
+        margin:0cm 8cm 0cm 8cm;
+}
+.d6{
+    background: orange;
+    text-align: center;
+    padding: 20px;
+    border-radius: 2cm;
+    font-size: italic;
+    gap: 5cm;
+        
+        margin:0cm 10cm 0cm 10cm;
+}
+.li{
+    background: purple;
+    text-align: center;
+    padding: 20px;
+    font-size: italic;
+
+}
+.friend{
+    display: grid;
+    grid-template-columns: repeat(200px,1fr);
+    grid-template-rows: repeat (50px 100px 50px);
+    gap: 10px;
+}
+header{
+    grid-column: 1/4;
+    background: purple;
+}
+main{
+    background: pink;
+
+}
+aside{
+    background: yellow;
+}
+footer{
+    background: cyan;
+}
