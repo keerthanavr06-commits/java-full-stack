@@ -1,0 +1,113 @@
+the variable must be letter or word
+no name start with the number
+number  can placed after the word or a letter
+insted of spaces use underscore
+/*let name="keethu";
+var age=20;
+const height="5.1";
+console.log(name);
+console.log(age);
+console.log(age+3);
+console.log(age-2);
+console.log(age*2);
+console.log(age/2);
+console.log(age%4);
+age+=3;
+
+console.log(age);
+age-=2;
+
+console.log(height);
+let age1=25;
+console.log(age>age1);
+console.log(age<age1);
+console.log(age==age1);
+console.log(age>=age1);
+console.log(age<=age1);*/
+
+/*let food="Briyani";
+let food1="idly";
+let food2="Masala Dosa";
+let food3="Pongal";
+let food4="Vada";
+let break_fast="Dosa";
+
+if(food==break_fast){
+    console.log("I will eat ");
+}
+else{
+console.log(break_fast+ " was my break fast today");
+}*/
+
+
+/*let money=6850;
+let notes=0;
+let reminder=0;
+
+
+if(money>500)
+    {
+        notes=Math.floor(money/500);
+        money=money%500;
+        console.log("500 notes are:"+notes);
+    }
+    if(money>200)
+    {
+        notes=Math.floor(money/200);
+        money=money%200;
+        console.log("200 notes are:"+notes);
+
+    }
+    if(money>100){
+        notes=Math.floor(money/100);
+        money=money%100;
+        console.log("100 notes are:"+notes);
+    }
+    if(money>50){
+        notes=Math.floor(money/50);
+        money=money%50;
+        console.log("50 notes are:"+notes);
+    }*/
+  
+   /*for(let i=1;i<=30;i++){
+    console.log("Day"+i+"completed");
+   }*/
+  /*for(let i=1;i<=10;j++){
+    console.log(2+)
+  }*/
+ /*let person=5;
+ let gifts=7;
+ if()*/
+function cook(){
+    console.log("pour the flour in tawa");
+    console.log("rub it round order with gareta")
+    console.log("spill some oil above")
+    console.log("")
+
+}
+function guess(n){
+    let guess=Number(prompt("Enter a number: "));
+    if(n==guess){
+        console.log("You guessed it right");
+        
+    }
+    else if(n<guess){
+        console.log("your guess is too low");
+        guess(n);
+    }
+    else{
+        console.log("your guess is too high");
+        guess(n);
+    }
+}
+let number=Math.floor(Math.random()*100)+1;
+guess(number);
+function num(n){
+    if(n>10){
+        return;
+    }
+    console.log(n);
+    n+=1;
+    num(n);
+}
+num(1);

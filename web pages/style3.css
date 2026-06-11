@@ -1,0 +1,45 @@
+img{
+    animation:picture 2s ease-in-out 3s infinite;
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border-style: inset;
+    border-width: 5px;
+    border-color: blue black red green;
+}
+@keyframes picture{
+    0%{
+        transform: rotate(0deg);
+    }
+    25%{
+          rotate(90deg);
+    }
+    50%{
+        transform: rotate(180deg);
+    }
+    75%{
+        transform: rotate(270deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+    0%{
+        border-color: blue black red green;
+    }
+    25%{
+        border-color: green blue black red;
+    }
+    50%{
+        border-color: red green blue black;
+    }
+    75%{
+        border-color: black red green blue;
+    }
+    100%{
+        border-color: blue black red green;
+    }
+    h1{
+        color: white;
+        
+    }
+}

@@ -12,6 +12,10 @@
     border-radius: 2cm;
      background: linear-gradient(45deg, red, orange,blue,skyblue);
      gap: 0px;
+
+}
+.d1:hover{
+    transform: skew(45deg);
 }
     
 .d2{
@@ -22,6 +26,9 @@
     border-radius: 2cm;
     gap:1cm;
      margin:0cm 2cm 0cm 2cm;
+}
+.d2{
+    animation: mymove 1s infinite;
 }
 
 .d3{
@@ -46,7 +53,7 @@
 .d5{
     background: green;
     text-align: center;
-    padding: 50px;
+    padding: 20px;
     margin: 10px;
     font-size: italic;
     border-radius: 2cm;
@@ -62,6 +69,15 @@
     gap: 5cm;
         
         margin:0cm 10cm 0cm 10cm;
+}
+.d7{
+    background: skyblue;
+    text-align: center;
+    padding: 20px;
+    font-size: italic;
+    border-radius: 2cm;
+    gap: 6cm;
+        margin:0cm 12cm 0cm 12cm;
 }
 .li{
     background: purple;

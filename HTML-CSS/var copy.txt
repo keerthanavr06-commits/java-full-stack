@@ -1,0 +1,4 @@
+the variable must be letter or word
+no name start with the number
+number  can placed after the word or a letter
+insted of spaces use un
