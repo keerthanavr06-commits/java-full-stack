@@ -3,27 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Forms</title>
-</head>
+    <title>Responsive form</title>
+    </head>
 <body>
-    <form>
-        <p> 
-            Name: <input type="text" placeholder="keethu"> <br>
-             Age: <input type="number" placeholder="20"><br>
-             Email: <input type="email" placeholder="keethu@example.com"><br>
-             Gender: <input type="radio" name="gender" id="1">Male
-             <input type="radio" name="gender" id="2">Female
-                <input type="radio" name="gender" id="3">Other<br>
-                Qualification: <input  type="checkbox" name="qualification" id="1">10 <sup>th</sup>
-                <input  type="checkbox" name="qualification" id="2">12 <sup>th</sup>
-                <input  type="checkbox" name="qualification" id="3">Btech
-                <input  type="checkbox" name="qualification" id="4">Master
-                <input  type="checkbox" name="qualification" id="5">Phd<br>
-                Password: <input type="password" placeholder="enter password"><br>
-                Date: <input type="date"><br>
-                
-
-        </p>
+    <h1>Driving License</h1>
+    <form id="details">
+        <label>Name:</label>
+        <input type="text" id="name" required>
+        <br><br>
+        <label>Email:</label>
+        <input type="email" id="mail" required>
+        <br><br>
+        <label>Phone no:</label>
+        <input type="number" id="phone" required>
+        <br><br>
+        <label>Age:</label>
+        <input type="number" id="age" required>
+        <br><br>
+        <label>Gender:</label>
+        <input type="text" id="gender" required>
+        <br><br>
+        <label>Address:</label>
+        <input type="text" id="address" required>
+        <br><br>
+        <label>Photo</label>
+        <input type="file" id="image" accept="image/*" required>
+        <br><br>
+        <button type="submit">Submit</button>
     </form>
+    <h2>License Details</h2>
+    <p id="p1"></p>
+    <p id="p2"></p>
+    <p id="p3"></p>
+    <p id="p4"></p>
+    <p id="p5"></p>
+    <p id="p6"></p>
+    <img id="dp" width="200px" >
+<script src="Form.js" ></script>
 </body>
 </html>

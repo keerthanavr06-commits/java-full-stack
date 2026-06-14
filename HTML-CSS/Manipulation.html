@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Celebration</title>
+    <link rel="stylesheet" href="Manipulation.css">
+</head>
+<body>
+    <div class="page">
+        <div class="stage">
+            <div class="balloon-track" id="balloonTrack"></div>
+            <div class="wish-card">
+                <h1>Happy Birthday!</h1>
+                <p class="subtitle">May your day be filled with joy, love, and sparkling surprises.</p>
+                <img src="files/cake.jpg" alt="Birthday cake" class="cake">
+                <p class="message">This cake is for the most amazing person celebrating today.</p>
+                <div class="buttons">
+                    <button id="showWishBtn">Show Surprise</button>
+                    <button id="toggleMusicBtn">Pause Music</button>
+                </div>
+                <div class="special" id="specialText">You are amazing — celebrate every moment with a smile!</div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="birthdayAudio" loop autoplay>
+        <source src="files/hbd.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <script src="Manipulation.js"></script>
+</body>
+</html>
