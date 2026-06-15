@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="body">
+    <h1 id="del">Star</h1>
+    <p id="p1">Moon</p>
+    <ul id="list">
+        <li id="DS">Demon Slayer</li>
+        <li id="one">one piece</li>
+        <li id="D"> </li>
+    </ul>
+    <script>
+        p.innerText="ammu";
+        console.log(p);
+        document.body.appendChild(p);
+        document.getElementById("del").remove();
+        let rename=document.createElement("p");
+        rename.innerText="Sher";
+        let name=document.getElementById("p1");
+        document.getElementById("body").replaceChild(rename,name);
+        let ammu=document.createElement("li");
+        ammu.innerText="ammu";
+        let one_piece=document.getElementById("one");
+        document.getElementById("list").insertBefore(ammu,one_piece);
+        let bleach= document.createElement("li");
+        bleach.innerText="bleach";
+        document.getElementById("one").after(bleach);
+        let spy=document.createElement("li");
+        spy.innerText="spy Family";
+        document.getElementById("spy");
+        
+    </script>
+    
+</body>
+</html>
